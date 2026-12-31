@@ -80,7 +80,7 @@ function App() {
         )}
       </main>
       <footer className="shell site-footer">
-        <span>Гектор · Кабинет покупателя</span><span>Данные и документы учебные</span>
+        <span>Кабинет покупателя</span><span>Данные и документы учебные</span>
       </footer>
     </>
   )
